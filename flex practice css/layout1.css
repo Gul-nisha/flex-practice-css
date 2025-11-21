@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    height: 500px;
+    background: #ddd;
+    margin: auto;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* Left Large Box */
+.box1 {
+    flex: 1;
+    background: #ff7b7b;
+}
+
+/* Right side layout */
+.right-side {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Box 2 */
+.box2 {
+    height: 40%;
+    background: #c7ff7b;
+}
+
+/* Bottom row (3 + 4a/4b) */
+.bottom-row {
+    display: flex;
+    gap: 20px;
+    height: 60%;
+}
+
+/* Box 3 */
+.box3 {
+    flex: 1;
+    background: #ff9aff;
+}
+
+/* Right column for 4a + 4b */
+.column-4 {
+    flex: 0.7;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.box4a, .box4b {
+    flex: 1;
+    background: #9ab0ff;
+}
+
+/* Text style inside boxes */
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
